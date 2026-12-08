@@ -18,7 +18,7 @@ Codex is OpenAI's coding agent. The Codex CLI runs in your terminal, reads your 
 
 ## Install
 
-From the [Codex CLI docs](https://learn.chatgpt.com/docs/codex/cli) and the [openai/codex README](https://github.com/openai/codex#readme) (checked Nov. 9, 2026; latest release 0.167.0, Apache 2.0 license).
+From the [Codex CLI docs](https://learn.chatgpt.com/docs/codex/cli) and the [openai/codex README](https://github.com/openai/codex#readme) (checked Dec. 8, 2026; latest stable release 0.171.0, released Nov. 20, 2026; Apache 2.0 license).
 
 macOS and Linux:
 
@@ -99,4 +99,4 @@ Codex is named here because lab members use it; this page describes the tool and
 - [AI-assisted development](https://github.com/ATR-Lab/dev-guidelines/blob/master/docs/ai-assisted-development.md) in the dev guidelines
 - [Codex documentation](https://learn.chatgpt.com/docs/codex/cli)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/codex.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/codex.md)</sub>

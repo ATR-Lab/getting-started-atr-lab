@@ -138,7 +138,7 @@ Checked on Sept. 30, 2026 with each repo's README and GitHub metadata:
 | Project | What it does | License | Activity | Firmware noted in README | ROS 2 |
 | --- | --- | --- | --- | --- | --- |
 | [abizovnuralem/go2_ros2_sdk](https://github.com/abizovnuralem/go2_ros2_sdk) | Unofficial ROS 2 driver for the Go2 Air, Pro and EDU: joint states, IMU, lidar point cloud, camera, joystick, SLAM (slam_toolbox), Nav2, foxglove_bridge. WebRTC over Wi-Fi; CycloneDDS over Ethernet (EDU) | BSD-2-Clause | Last commit July 13, 2026; last release v0.2.0 (June 2024) | Notes behavior on v1.1.7; per-device AES-128 key from 1.1.15 | Tested on Ubuntu 22.04 with Humble, Iron and Rolling |
-| [legion1581/unitree_webrtc_connect](https://github.com/legion1581/unitree_webrtc_connect) (was `go2_webrtc_connect`) | Python WebRTC driver for Go2 Air, Pro and EDU: local AP, local STA and remote (through Unitree's server, needs account credentials) | MIT | Release v2.2.0, Aug. 17, 2026 | 1.0.19-1.0.25, 1.1.1-1.1.14, 1.1.15 and later (with key) | None (a Python library, Python 3.8 or later) |
+| [legion1581/unitree_webrtc_connect](https://github.com/legion1581/unitree_webrtc_connect) (was `go2_webrtc_connect`) | Python WebRTC driver for Go2, G1 and R1: local AP, local STA and remote (through Unitree's server, needs account credentials) | MIT | Release v2.3.0, Nov. 28, 2026 | 1.0.19-1.0.25, 1.1.1-1.1.14, 1.1.15 and later (with key) | None (a Python library, Python 3.8 or later) |
 | [tfoldi/go2-webrtc](https://github.com/tfoldi/go2-webrtc) | The original WebRTC work the others build on | BSD-2-Clause | Last commit Jan. 19, 2026 (firmware 1.1.8 protocol); no releases | Not listed | None |
 
 Of the distros go2_ros2_sdk lists, only Humble is still supported, until May 2027; Iron reached end of life on Dec. 4, 2024 ([ROS 2 distributions](https://docs.ros.org/en/rolling/Releases.html)). For the lab's ROS 2 setup, see [ROS 2](../tech-stack/ros2.md) and the lab-robots page in [All things ROS 2](https://github.com/ATR-Lab/all-things-ros2/blob/main/docs/08-lab-robots.md).
@@ -205,4 +205,4 @@ Read the lab's safety rules first, especially [robots in motion](../lab-rules/sa
 - [Lab safety rules](../lab-rules/safety.md)
 - Tech stack: [ROS 2](../tech-stack/ros2.md) · [MuJoCo](../tech-stack/mujoco.md) · [Isaac Sim](../tech-stack/isaac-sim.md) · [Docker](../tech-stack/docker.md)
 
-<sub>Last reviewed: Nov. 5, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/unitree-go2.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/unitree-go2.md)</sub>

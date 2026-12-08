@@ -15,14 +15,14 @@
 
 ## Versions and packages
 
-Checked on Nov. 9, 2026:
+Checked on Dec. 8, 2026:
 
 | Package | Version | What it is | Install |
 | --- | --- | --- | --- |
 | `mujoco` | **4.0.0** | The engine and its Python bindings; Python 3.10 or later | `pip install mujoco` |
 | `mujoco-mjx` | 4.0.0 (Nov. 6, 2026) | MJX: MuJoCo rewritten in JAX, for many simulations in parallel on a GPU or TPU; Python 3.11 or later | `pip install mujoco-mjx` |
 | `mujoco-warp` | 4.0.0 (Nov. 6, 2026) | MuJoCo Warp (MJWarp): a GPU version for NVIDIA hardware, maintained by Google DeepMind and NVIDIA; Python 3.11 or later | `pip install mujoco-warp` |
-| `playground` | 1.0.1 (Nov. 9, 2026) | [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground): ready-made robot environments and learning tasks written in PyTorch on MuJoCo and MuJoCo Warp (the earlier JAX/MJX environments are kept under `rss2025`); Python 3.12 or 3.13 | `pip install playground` |
+| `playground` | 1.1.0 (Nov. 23, 2026) | [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground): ready-made robot environments and learning tasks written in PyTorch on MuJoCo and MuJoCo Warp (the earlier JAX/MJX environments are kept under `rss2025`); Python 3.12 to 3.14 | `pip install playground` |
 | `mujoco-menagerie` | 2026.9.0 | Downloads and loads Menagerie models by name | `pip install mujoco-menagerie` |
 
 Sources: [MuJoCo releases](https://github.com/google-deepmind/mujoco/releases), [Python docs](https://mujoco.readthedocs.io/en/latest/python.html), [MJX docs](https://mujoco.readthedocs.io/en/latest/mjx.html), [MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp), PyPI ([mujoco-core](https://pypi.org/project/mujoco-core/), [mujoco-mjx](https://pypi.org/project/mujoco-mjx/), [mujoco-warp](https://pypi.org/project/mujoco-warp/), [playground](https://pypi.org/project/playground/)) and the [Menagerie README](https://github.com/google-deepmind/mujoco_menagerie#readme). MuJoCo is Apache 2.0; each Menagerie model carries its own license file.
@@ -101,4 +101,4 @@ Book GPU time on the lab machines before long runs ([shared machines and GPUs](.
 - [Research standards: reproducibility](../research/standards.md#reproducibility-and-artifacts)
 - [MuJoCo documentation](https://mujoco.readthedocs.io/)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/mujoco.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/mujoco.md)</sub>

@@ -2,7 +2,7 @@
 
 > **Read this when** you are about to set up, use or check out the lab's NVIDIA Jetson AGX Thor Developer Kit for on-robot AI, containers or Isaac ROS.
 
-This page covers the Jetson AGX Thor Developer Kit: its specs, how to install JetPack, power modes, running GPU containers and which ROS 2 and Isaac ROS versions work on it. The one thing to remember: **JetPack 7 runs Ubuntu 24.04**, so plain ROS 2 Jazzy installs from the standard packages, while the newest Isaac ROS (5.0) uses ROS 2 Lyrical from NVIDIA's own package repository. Pick one stack per project and write it down.
+This page covers the Jetson AGX Thor Developer Kit: its specs, how to install JetPack, power modes, running GPU containers and which ROS 2 and Isaac ROS versions work on it. The one thing to remember: **JetPack 7 runs Ubuntu 24.04**, so plain ROS 2 Jazzy installs from the standard packages, while the newest Isaac ROS (5.1) uses ROS 2 Lyrical from NVIDIA's own package repository. Pick one stack per project and write it down.
 
 ## Contents
 
@@ -58,7 +58,7 @@ From NVIDIA's [Jetson Thor product page](https://www.nvidia.com/en-us/autonomous
 
 ## First steps
 
-NVIDIA's [quick start](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/quick_start.html) installs the operating system from a USB stick, with no second Ubuntu computer needed. On Sept. 30, 2026 the latest release for the kit was **JetPack 7.2.1** with Jetson Linux 39.2.1 ([JetPack downloads](https://developer.nvidia.com/embedded/jetpack/downloads)). Reinstalling erases the kit, so ask `[Jetson AGX Thor owner or contact name]` before you do it.
+NVIDIA's [quick start](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/quick_start.html) installs the operating system from a USB stick, with no second Ubuntu computer needed. The ISO image on the downloads page is **JetPack 7.2.1** with Jetson Linux 39.2.1. JetPack 7.2.2 with Jetson Linux 39.2.2 is installed by writing the 7.2.1 image, then running `sudo apt update` and `sudo apt dist-upgrade` ([JetPack downloads](https://developer.nvidia.com/embedded/jetpack/downloads)). Reinstalling erases the kit, so ask `[Jetson AGX Thor owner or contact name]` before you do it.
 
 1. Finish the [hardware checklist](README.md#before-you-use-any-hardware).
 2. On any computer with at least 25 GB free, download the Jetson ISO image from the [JetPack downloads page](https://developer.nvidia.com/embedded/jetpack/downloads) and write it to a USB stick of 16 GB or more with Balena Etcher.
@@ -81,7 +81,7 @@ NVIDIA's [quick start](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide
    cat /etc/nv_tegra_release
    ```
 
-NVIDIA also documents flashing with SDK Manager or the Linux_for_Tegra flash scripts from an Ubuntu host ([BSP setup](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/setup_bsp.html)). Moving to Jetson Linux 39.2.x is not supported as an `apt` upgrade: you reinstall. A kit whose firmware was updated to 39.2.x can't boot older installer images ([compatibility note](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/twa_uefi_iso_compatibility.html)).
+NVIDIA also documents flashing with SDK Manager or the Linux_for_Tegra flash scripts from an Ubuntu host ([BSP setup](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/setup_bsp.html)). Moving to Jetson Linux 39.2.x from an earlier JetPack 7 release is not supported as an `apt` upgrade: you reinstall. A kit whose firmware was updated to 39.2.x can't boot older installer images ([compatibility note](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/twa_uefi_iso_compatibility.html)).
 
 ## Software
 
@@ -129,10 +129,11 @@ Inside the container, `torch.cuda.get_device_name(0)` should report `NVIDIA Thor
 | Option | ROS 2 distro | Notes |
 | --- | --- | --- |
 | Upstream ROS 2 | Jazzy | Tier 1 on Ubuntu 24.04 arm64 ([REP 2000](https://reps.openrobotics.org/rep-2000/)); supported until May 2029 |
-| Isaac ROS 5.0.0 (Sept. 21, 2026) | Lyrical | "Migrated to ROS 2 Lyrical Luth"; installs Lyrical for Ubuntu 24.04 from NVIDIA's Isaac ROS Buildfarm repository, because upstream Lyrical targets Ubuntu 26.04. Removed the NITROS packages ([release notes](https://nvidia-isaac-ros.github.io/releases/index.html)) |
+| Isaac ROS 5.1.0 (Nov. 16, 2026) | Lyrical | Added support for JetPack 7.2.1 and DeepStream 9.1; adds the `isaac_ros_grasping` package for GraspGenX grasp generation ([release notes](https://nvidia-isaac-ros.github.io/releases/index.html)) |
+| Isaac ROS 5.0.0 (Sept. 18, 2026) | Lyrical | "Migrated to ROS 2 Lyrical Luth"; installs Lyrical for Ubuntu 24.04 from NVIDIA's Isaac ROS Buildfarm repository, because upstream Lyrical targets Ubuntu 26.04. Removed the NITROS packages ([release notes](https://nvidia-isaac-ros.github.io/releases/index.html)) |
 | Isaac ROS 4.6.0 (Aug. 18, 2026) | Jazzy | Added JetPack 7.2 support ([4.6 getting started](https://nvidia-isaac-ros.github.io/v/release-4.6/getting_started/index.html)) |
 
-Isaac ROS 5.0 lists "Jetson Thor (T5000 and T4000)" with **JetPack 7.2** and a 128 GB or larger NVMe drive ([getting started](https://nvidia-isaac-ros.github.io/getting_started/index.html)); its setup steps also set the power mode to MAXN. Check the release notes before pairing it with JetPack 7.2.1. Lab guides: [ROS 2](../tech-stack/ros2.md), [Isaac Sim](../tech-stack/isaac-sim.md) and the lab-robots page in [All things ROS 2](https://github.com/ATR-Lab/all-things-ros2/blob/main/docs/08-lab-robots.md).
+Isaac ROS 5.0 lists "Jetson Thor (T5000 and T4000)" with **JetPack 7.2** and a 128 GB or larger NVMe drive ([getting started](https://nvidia-isaac-ros.github.io/getting_started/index.html)); its setup steps also set the power mode to MAXN. Isaac ROS 5.1 adds JetPack 7.2.1 support. The JetPack 7.2.2 downloads page lists Isaac ROS as "Coming soon", so check the Isaac ROS release notes before pairing it with JetPack 7.2.2. Lab guides: [ROS 2](../tech-stack/ros2.md), [Isaac Sim](../tech-stack/isaac-sim.md) and the lab-robots page in [All things ROS 2](https://github.com/ATR-Lab/all-things-ros2/blob/main/docs/08-lab-robots.md).
 
 ## Safety
 
@@ -170,4 +171,4 @@ Read the lab's [safety rules](../lab-rules/safety.md) first, including [workbenc
 - [Lab safety rules](../lab-rules/safety.md)
 - Tech stack: [Docker](../tech-stack/docker.md) · [ROS 2](../tech-stack/ros2.md) · [Isaac Sim](../tech-stack/isaac-sim.md)
 
-<sub>Last reviewed: Nov. 5, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/jetson-agx-thor.md)</sub>
+<sub>Last reviewed: Dec. 8, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/jetson-agx-thor.md)</sub>
