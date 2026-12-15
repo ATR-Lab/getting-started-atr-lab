@@ -24,7 +24,7 @@
 | Policies | Imitation learning, reinforcement learning and vision-language-action models ([below](#policies)) |
 | Simulation environments | Optional extras such as `aloha` and `pusht` for testing policies without hardware |
 
-Versions checked on Nov. 9, 2026: the latest release is **0.7.0** (Nov. 5, 2026) on [GitHub](https://github.com/huggingface/lerobot/releases) and [PyPI](https://pypi.org/project/lerobot/), and it needs **Python 3.12 or later**.
+Versions checked on Dec. 15, 2026: the stable release is **0.7.1** (Dec. 10, 2026) on [GitHub](https://github.com/huggingface/lerobot/releases) and [PyPI](https://pypi.org/project/lerobot/), and it needs **Python 3.12 or later**.
 
 ## Install
 
@@ -156,4 +156,4 @@ The [compute hardware guide](https://huggingface.co/docs/lerobot/hardware_guide)
 - [Research standards](../research/standards.md): data management and reproducibility
 - [LeRobot documentation](https://huggingface.co/docs/lerobot)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/lerobot.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/lerobot.md)</sub>

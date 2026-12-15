@@ -42,7 +42,7 @@ On Linux, Docker Desktop runs its own virtual machine with a separate `desktop-l
 
 ## Install Docker Engine on Ubuntu
 
-For Ubuntu 22.04, 24.04 and 26.04 LTS on x86_64 or arm64, from Docker's [Ubuntu install guide](https://docs.docker.com/engine/install/ubuntu/) (checked Sept. 30, 2026). If the machine already has Docker from Ubuntu's own packages (`docker.io`), remove it first:
+For Ubuntu 22.04, 24.04 and 26.04 LTS and Ubuntu 26.10 on x86_64 or arm64, from Docker's [Ubuntu install guide](https://docs.docker.com/engine/install/ubuntu/) (checked Dec. 15, 2026). If the machine already has Docker from Ubuntu's own packages (`docker.io`), remove it first:
 
 ```bash
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc docker-buildx podman-docker containerd runc | cut -f1)
@@ -227,4 +227,4 @@ The full ROS 2 guide, including when to use ROSEnv and when to install natively,
 - [All things ROS 2](https://github.com/ATR-Lab/all-things-ros2): installing ROS 2 natively or with ROSEnv
 - [Dev guidelines](https://github.com/ATR-Lab/dev-guidelines)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/docker.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/docker.md)</sub>

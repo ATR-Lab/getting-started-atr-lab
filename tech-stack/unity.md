@@ -14,12 +14,13 @@
 
 ## Versions and licenses
 
-Checked on Nov. 9, 2026, on [Unity 6 releases](https://unity.com/releases/unity-6):
+Checked on Dec. 15, 2026, on [Unity 6 releases](https://unity.com/releases/unity-6):
 
 | Version | Support | Use it for |
 | --- | --- | --- |
-| **Unity 6.3 LTS** (6000.3) | Long-term support until December 2027 | New lab projects: the current long-term-support release |
-| Unity 6.0 LTS (6000.0) | Two-year LTS ended October 2026 (one more year for Unity Enterprise and Unity Industry subscribers) | Existing projects only; move them to 6.3 |
+| **Unity 6.7 LTS** (6000.7) | Two-year long-term support, with one more year for Unity Enterprise and Unity Industry subscribers | New lab projects, unless a package you need does not support it yet |
+| Unity 6.3 LTS (6000.3) | Long-term support until December 2027 | Existing projects; check that your packages support 6.7 before you move |
+| Unity 6.0 LTS (6000.0) | Two-year LTS ended October 2026 (one more year for Unity Enterprise and Unity Industry subscribers) | Existing projects only; move them to 6.3 or 6.7 |
 | Newer 6.x update releases | Shorter support | Only if a package you need requires one |
 
 Install Unity through Unity Hub and pin the exact editor version (for example `6000.3.x`) in the project's README, so everyone opens the project with the same one.
@@ -64,4 +65,4 @@ For a new project, the rosbridge route is the most actively maintained today, at
 - [TeleBot-4R-XR](https://github.com/ATR-Lab/TeleBot-4R-XR), the lab's Meta Quest interface for TeleBot-4R
 - [Autodesk Fusion and Inventor](autodesk.md): models and meshes for Unity scenes
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/unity.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/unity.md)</sub>

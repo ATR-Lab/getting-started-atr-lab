@@ -64,7 +64,7 @@ The README's reference prices were $121.94 for one follower arm and $229.88 for 
 
 ## First steps
 
-These steps follow the [LeRobot SO-101 guide](https://huggingface.co/docs/lerobot/so101) (LeRobot v0.7.0, released on PyPI Nov. 5, 2026). If the arms are already assembled, set up and calibrated, skip to step 5 and ask `[SO-101 owner or contact name]` for the IDs.
+These steps follow the [LeRobot SO-101 guide](https://huggingface.co/docs/lerobot/so101) (LeRobot v0.7.1, released on PyPI Dec. 10, 2026). If the arms are already assembled, set up and calibrated, skip to step 5 and ask `[SO-101 owner or contact name]` for the IDs.
 
 1. **Finish the [hardware checklist](README.md#before-you-use-any-hardware)** and read [Safety](#safety) below.
 2. **Install LeRobot.** It needs Python 3.12 or later ([installation guide](https://huggingface.co/docs/lerobot/installation)). On Linux, the default PyTorch wheels need an NVIDIA driver of 580.65 or later; on Apple silicon, PyTorch needs macOS 14 or later, and GPU (MPS) acceleration needs macOS 15:
@@ -265,4 +265,4 @@ Read the lab's safety rules first, especially [robots in motion](../lab-rules/sa
 - [Lab safety rules](../lab-rules/safety.md)
 - Tech stack: [LeRobot](../tech-stack/lerobot.md) · [MuJoCo](../tech-stack/mujoco.md) · [Isaac Sim](../tech-stack/isaac-sim.md)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/lerobot-so-101.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/lerobot-so-101.md)</sub>

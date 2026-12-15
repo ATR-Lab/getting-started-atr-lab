@@ -15,12 +15,12 @@
 
 ## Releases
 
-From Gazebo's [releases page](https://gazebosim.org/docs/latest/releases/), checked Sept. 30, 2026:
+From Gazebo's [releases page](https://gazebosim.org/docs/latest/releases/), checked Dec. 15, 2026:
 
 | Release | Released | End of life | Support |
 | --- | --- | --- | --- |
 | Jetty | Sept. 2025 | May 2031 | Long-term support (LTS) |
-| Ionic | Sept. 2024 | Dec. 2026 | Standard |
+| Ionic | Sept. 2024 | Dec. 2026 | End of life |
 | Harmonic | Sept. 2023 | May 2029 | LTS |
 | Fortress | Sept. 2021 | May 2027 | LTS |
 | "M" (name not yet announced) | Planned March 2027 | Planned Dec. 2028 | |
@@ -78,4 +78,4 @@ Gazebo Classic (the old `gazebo` 11 with `gazebo_ros_pkgs`) reached end of life 
 - [Isaac Sim](isaac-sim.md) and [MuJoCo](mujoco.md): the lab's other simulators
 - [Gazebo documentation](https://gazebosim.org/docs/latest/getstarted/)
 
-<sub>Last reviewed: Nov. 6, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/gazebo.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/gazebo.md)</sub>
