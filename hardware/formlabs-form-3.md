@@ -23,7 +23,7 @@ The [Formlabs Form 3](https://formlabs.com/3d-printers/form-3/) is a desktop ste
 What the lab uses it for: `[what the lab prints on the Form 3, for example prototype parts and robot fixtures]`. Who may use it: `[trained users]`. Resin costs money, so prints need `[resin budget/approval]`.
 
 > [!NOTE]
-> Formlabs has replaced the Form 3 line with the Form 4. Its [support notice](https://formlabs.com/support/Ongoing-support-for-the-Form-3-and-Form-3B/) says consumables and support for Form 3 generation printers continue "until at least January 2028", and spare parts until at least January 2027. The lab's plan: [resins and the end-of-support plan](#resins-and-the-end-of-support-plan).
+> Formlabs has replaced the Form 3 line with the Form 4. Its [support notice](https://formlabs.com/support/Ongoing-support-for-the-Form-3-and-Form-3B/) says consumables and support for Form 3 generation printers continue "until at least January 2028", and user-replaceable spare parts continue "while supplies last", though some parts may go out of stock sooner. The lab's plan: [resins and the end-of-support plan](#resins-and-the-end-of-support-plan).
 
 ## Key specs
 
@@ -162,4 +162,4 @@ Formlabs says uncured resin "may be classified as hazardous waste" and that you 
 - [Lab safety rules](../lab-rules/safety.md)
 - Tech stack: [Autodesk tools for CAD](../tech-stack/autodesk.md)
 
-<sub>Last reviewed: Nov. 5, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/formlabs-form-3.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked Sept. 30, 2026 · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/hardware/formlabs-form-3.md)</sub>

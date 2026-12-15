@@ -18,7 +18,7 @@ Claude Code is Anthropic's coding agent: it runs in your terminal (and in editor
 
 ## Install
 
-From Anthropic's [setup guide](https://code.claude.com/docs/en/setup) (checked Sept. 30, 2026). Claude Code runs on macOS 13 or later, Ubuntu 20.04 or later, Debian 10 or later and Windows 10 1809 or later, with at least 4 GB of RAM.
+From Anthropic's [setup guide](https://code.claude.com/docs/en/setup) (checked Dec. 15, 2026). Claude Code runs on macOS 13 or later, Ubuntu 20.04 or later, Debian 10 or later, Alpine Linux 3.19 or later and Windows 10 1809 or later, with at least 4 GB of RAM.
 
 macOS, Linux and WSL (the native installer, which updates itself):
 
@@ -38,7 +38,7 @@ macOS with Homebrew (does not update itself; run `brew upgrade claude-code`):
 brew install --cask claude-code
 ```
 
-The guide also lists WinGet, npm (Node.js 22 or later) and signed apt, dnf and apk repositories. Check the install:
+The guide also lists WinGet, npm (Node.js 18 or later) and signed apt, dnf and apk repositories. Check the install:
 
 ```bash
 claude --version
@@ -69,7 +69,7 @@ Claude Code reads project instructions from `CLAUDE.md` files at the start of ev
 @AGENTS.md
 ```
 
-The `@` imports the file, so Claude Code reads exactly what other agents read. Recent versions of Claude Code (v2.1.277 or later) also read `AGENTS.md` directly when a repository has no `CLAUDE.md`, but the import works in every version and setup ([memory docs](https://code.claude.com/docs/en/memory#agentsmd)). Run `/context` in a session to see which instruction files loaded.
+The `@` imports the file, so Claude Code reads exactly what other agents read. Recent versions of Claude Code (v2.1.277 or later) also read `AGENTS.md` directly when a repository has no `CLAUDE.md`, but the import works in every version and setup ([memory docs](https://code.claude.com/docs/en/memory#agentsmd)). Run `/memory` in a session to see which instruction files loaded.
 
 In a repository with no instructions yet, `/init` drafts a `CLAUDE.md` from the code. For a lab repository, move what it writes into `AGENTS.md` and follow the documentation standards in the [dev guidelines](https://github.com/ATR-Lab/dev-guidelines).
 
@@ -109,4 +109,4 @@ Claude Code is named here because lab members use it; this page describes the to
 - [AI-assisted development](https://github.com/ATR-Lab/dev-guidelines/blob/master/docs/ai-assisted-development.md) in the dev guidelines
 - [Claude Code documentation](https://code.claude.com/docs/en/overview)
 
-<sub>Last reviewed: Nov. 9, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/claude-code.md)</sub>
+<sub>Last reviewed: Dec. 15, 2026 · Sources checked on that date · [Suggest a change](https://github.com/ATR-Lab/getting-started-atr-lab/edit/master/tech-stack/claude-code.md)</sub>
